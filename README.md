@@ -4,7 +4,7 @@
 
 I help teams serve AI models on Kubernetes, reduce GPU costs and test changes before they reach customers. I have 15 years in infrastructure and platform engineering, including work in regulated environments. I hold the CKA and CKS certifications.
 
-On a consulting engagement, I designed a vLLM serving stack on Amazon EKS. Moving eligible workloads to Spot GPUs with graceful interruption handling cut inference compute costs by about 40%.
+On a consulting engagement, I designed a vLLM serving stack on Amazon EKS, with Karpenter for GPU capacity, Terraform for provisioning and ArgoCD for delivery. Moving eligible workloads to Spot GPUs with graceful interruption handling cut inference compute costs by about 40%.
 
 [Email me](mailto:sai@vjsairam.com) about an inference cost assessment or an EKS upgrade. [View my portfolio](https://vjsairam.com).
 
